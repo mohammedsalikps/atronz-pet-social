@@ -25,6 +25,24 @@ and Android package id — nothing here touches the Pet Health app.
 Both dev servers can run at the same time, and both APKs can be installed on the
 same device.
 
+## Screenshots
+
+Captured from the Android build running on an emulator. Everything shown is the
+app's bundled demo data.
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/home-feed.png" width="200" alt="Home feed screen"><br><sub>Home feed with For You, Following and Nearby tabs</sub></td>
+    <td align="center"><img src="docs/screenshots/discover.png" width="200" alt="Discover Pets screen"><br><sub>Discover Pets: demo-only notice, search, filters and compare selector</sub></td>
+    <td align="center"><img src="docs/screenshots/matches.png" width="200" alt="Matches screen"><br><sub>Matches: received, sent and linked interests</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/messages.png" width="200" alt="Messages screen"><br><sub>Messages: demo conversation list with search</sub></td>
+    <td align="center"><img src="docs/screenshots/my-pets.png" width="200" alt="My Pets screen"><br><sub>My Pets: pet cards with edit, active and remove actions</sub></td>
+    <td align="center"><img src="docs/screenshots/marketplace.png" width="200" alt="Marketplace screen"><br><sub>Marketplace: demo notice, search, sort, filters and demo cart</sub></td>
+  </tr>
+</table>
+
 ## Stack
 
 React 18 · TypeScript · Vite 5 · Tailwind CSS 3 · React Router 6 (`HashRouter`) ·
